@@ -13,6 +13,7 @@ import {
   Images,
   X,
 } from "lucide-react";
+import hero from '../assets/kilimanjaro-view.jpg';
 
 type Img = {
   id: string;
@@ -22,7 +23,7 @@ type Img = {
 };
 
 const SITE_URL = "https://karembotours.co.ke";
-const HERO = "/gallery/wildebeest-herd-mara.jpg";
+const HERO = hero;
 
 const absoluteUrl = (url: string) =>
   url.startsWith("http") ? url : `${SITE_URL}${url.startsWith("/") ? "" : "/"}${url}`;

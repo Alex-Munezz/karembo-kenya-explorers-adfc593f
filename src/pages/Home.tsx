@@ -12,9 +12,9 @@ import { usePackagesByCategory } from "@/hooks/usePackages";
 import { Seo } from "@/components/Seo";
 
 import HERO from "@/assets/uploads/wildebeest-crossing.jpg";
-import MARA from "@/assets/uploads/elephant-tusks.jpg";
-import WILDLIFE from "@/assets/uploads/lion-male.jpg";
-import LANDSCAPE from "@/assets/uploads/elephant-crossing.jpg";
+import MARA from "@/assets/karembo-tour-van.jpg";
+import WILDLIFE from "@/assets/ostrich-nnp.jpeg";
+import LANDSCAPE from "@/assets/karembo-guests.jpeg";
 import EXPERIENCE from "@/assets/uploads/safari-binoculars.jpg";
 
 const SITE_URL = "https://karembotours.co.ke";

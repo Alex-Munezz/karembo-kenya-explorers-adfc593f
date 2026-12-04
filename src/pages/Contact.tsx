@@ -22,9 +22,9 @@ import { Seo } from "@/components/Seo";
 import { supabase } from "@/integrations/supabase/client";
 import { tours } from "@/data/tours";
 import { generateQuotePdf } from "@/lib/quotePdf";
-
+import hero from "../assets/karembo-guests.jpeg";
 const SITE_URL = "https://karembotours.co.ke";
-const HERO = "/gallery/elephant-crossing.jpg";
+const HERO = hero;
 
 const schema = z.object({
   name: z.string().trim().min(2, "Name must be at least 2 characters").max(100),

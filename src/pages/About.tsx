@@ -16,7 +16,7 @@ import { Button } from "@/components/ui/button";
 import { Seo, orgJsonLd } from "@/components/Seo";
 
 import HERO from "@/assets/uploads/lioness-resting.jpg";
-import STORY_IMG from "@/assets/uploads/lion-male.jpg";
+import STORY_IMG from "@/assets/20241224_181045.jpg";
 
 const SITE_URL = "https://karembotours.co.ke";
 

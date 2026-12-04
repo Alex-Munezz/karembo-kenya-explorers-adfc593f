@@ -4,7 +4,7 @@ import { PackageCard } from "@/components/PackageCard";
 import { usePackagesByCategory } from "@/hooks/usePackages";
 import { Seo } from "@/components/Seo";
 
-import HERO from "@/assets/uploads/elephant-tusks.jpg";
+import HERO from "@/assets/giraffe-nnp.jpeg";
 
 const SITE_URL = "https://karembotours.co.ke";
 
